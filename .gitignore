@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+data/
+*.sqlite
+*.db
+.env
+.env.*
+!.env.example
+*.exe
+*.o
+*.out
+*.log
+.DS_Store
+Thumbs.db
+

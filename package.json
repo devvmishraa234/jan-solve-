@@ -1,0 +1,24 @@
+{
+  "name": "jansolve",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JanSolve — Civic & Community Problem-Solving Platform for Small Cities and Towns",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm.cmd run server\" \"npm.cmd --prefix client run dev\"",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "npm.cmd --prefix client run build",
+    "test": "node --test server/tests/api.test.js",
+    "db:init-mysql": "node server/db/initMysql.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
